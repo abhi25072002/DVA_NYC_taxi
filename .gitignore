@@ -1,0 +1,13 @@
+# raw data (download from NYC TLC, see README)
+taxi_raw/
+taxi_processed/grouped_23_25.parquet
+
+# environments
+venv/
+.venv/
+__pycache__/
+
+# editor litter
+.vscode/
+.DS_Store
+*.swp
